@@ -39,7 +39,7 @@ dialog{border:1px solid var(--gold);border-radius:20px;background:var(--panel);c
 <div class="actions"><a class="btn gold" href="#/disciples">Découvrir les Disciples →</a><a class="btn" href="#/chants">Le chansonnier ♫</a></div></div><div class="hero-art" aria-label="Emblème de La Cuisse">🦵</div></div>
 <div class="stats"><div class="stat"><strong>04</strong>Seigneurs</div><div class="stat"><strong>12</strong>Disciples</div><div class="stat"><strong>∞</strong>Hip cuisse</div></div>
 <div class="section-head"><div class="eyebrow">Notre histoire</div><h2> la Cuisse</h2></div>
-<div class="grid"><article class="panel wide"><h3>La Cuisse, c’est qui ?</h3><p>La très élitiste et hautement éjaculante CUISSE est composée de 4 Seigneurs et de 12 Disciples, répartis en quatre catégories : 3 Steeves, 3 Rubalises, 3 Mikes et 3 Marc-Andrés.</p></article>
+<div class="grid"><article class="panel wide"><h3>La Cuisse, c’est qui ?</h3><p>La très élitiste et hautement éjaculante CUISSE est composée de 4 Seigneurs et de 12 Disciples, répartis en cinq catégories : 3 Steeves, 3 Rubalises, 3 Mikes et 3 Marc-Andrés et Une nouvelle section Erasmus pour ceux qui sont allés répandre la sage parole dans d’autres pays.</p></article>
 <article class="panel"><h3>Cantus-cuisse, c’est quoi ?</h3><p>Un événement secret où les chants présents sur ce site sont chantés dans une cave sombre à l'abri des regards.</p></article>
 <article class="panel"><h3>Pourquoi « La Cuisse » ?</h3><p>Un jour, plus précisément lors du souper savoyard du Skiingé 2025, après avoir savouré notre souper et dégusté du bon vin, nous sommes allés en téléphérique faire un bowling et bien d’autres choses secrètes. C’est ce jour-là que la Cuisse est née.</p></article>
 <article class="panel"><h3>Hip cuisse day ?</h3><p>Le hip cuisse day est le plus beau jour de l'année car on y fête la cuisse. On le fête tous les jours de l'année donc n'hésitez pas à le souhaiter à vos camarades pour renforcer vos amitiés. ATTENTION, le 12 octobre sera le pire jour de votre vie car c'est le non-hip cuisse day et vous devrez pleurer de toutes vos forces.</p></article>
@@ -979,25 +979,30 @@ hip cuisse hip hip hip`
   ];
 
 const K={members:'laCuisse_members_v4',disciples:'laCuisse_disciples_v4',songs:'laCuisse_songs_v2'};
-const grades=['Steeve','Rubalise','Mike','Marc-André'];
-// MODIFIER LES 12 DISCIPLES ICI : name, nick, gradeTitle, bio, photo
+
+const grades=['Steeve','Rubalise','Mike','Marc-André','Erasmus'];
+
+// MODIFIER LES 13 DISCIPLES ICI : name, nick, gradeTitle, bio, photo
+
 const defaults = [
   {id:'Steeve-1', grade:'Steeve', number:1, name:'Bartho', nick:'Vachus', gradeTitle:'Steeve 1', bio:'baiseur de manchots', photo:''},
   {id:'Steeve-2', grade:'Steeve', number:2, name:'Fasciana', nick:'Piermenus', gradeTitle:'Steeve 2', bio:'', photo:''},
-  {id:'Steeve-3', grade:'Steeve', number:3, name:'Closset', nick:'Maisonclausus ', gradeTitle:'Steeve 3', bio:'', photo:''},
+  {id:'Steeve-3', grade:'Steeve', number:3, name:'Miller', nick:'Emmachapelius', gradeTitle:'Steeve 3', bio:'Hip cuisse comme dit le dicton', photo:''},
 
-  {id:'Rubalise-1', grade:'Rubalise', number:1, name:'Wegria', nick:'Anus ', gradeTitle:'Rubalise 1', bio:'', photo:''},
-  {id:'Rubalise-2', grade:'Rubalise', number:2, name:'Miller', nick:'Emmachapelius ', gradeTitle:'Rubalise 2', bio:'Hip cuisse comme dit le dicton', photo:''},
-  {id:'Rubalise-3', grade:'Rubalise', number:3, name:'Vandyck', nick:'MDMus', gradeTitle:'Rubalise 3', bio:'Ancien largement le plus emblématique du CB Ingé, revit une seconde jeunesse grâce à la Noble, très Prestigieuse et hautement Jalousée Cuisse', photo:''},
+  {id:'Rubalise-1', grade:'Rubalise', number:1, name:'Wegria', nick:'Anus', gradeTitle:'Rubalise 1', bio:'', photo:''},
+  {id:'Rubalise-2', grade:'Rubalise', number:2, name:'Vandyck', nick:'MDMus', gradeTitle:'Rubalise 2', bio:'Ancien largement le plus emblématique du CB Ingé, revit une seconde jeunesse grâce à la Noble, très Prestigieuse et hautement Jalousée Cuisse', photo:''},
+  {id:'Rubalise-3', grade:'Rubalise', number:3, name:'Closset', nick:'Maisonclausus', gradeTitle:'Rubalise 3', bio:'', photo:''},
 
-  {id:'Mike-1', grade:'Mike', number:1, name:'Leruth', nick:'Minibus ', gradeTitle:'Mike 1', bio:'', photo:''},
+  {id:'Mike-1', grade:'Mike', number:1, name:'Timmermans', nick:'Foetus', gradeTitle:'Mike 1', bio:'', photo:''},
   {id:'Mike-2', grade:'Mike', number:2, name:'à déterminer', nick:'', gradeTitle:'Mike 2', bio:'', photo:''},
-  {id:'Mike-3', grade:'Mike', number:3, name:'à déterminer', nick:'', gradeTitle:'Mike 3', bio:'', photo:''},
+  {id:'Mike-3', grade:'Mike', number:3, name:'Resmini', nick:'LGBTQIAplus', gradeTitle:'Mike 3', bio:'', photo:''},
 
-  {id:'Marc-André-1', grade:'Marc-André', number:1, name:'Javaux', nick:'Rabittus ', gradeTitle:'Marc-André 1', bio:'', photo:''},
-  {id:'Marc-André-2', grade:'Marc-André', number:2, name:'Lachi', nick:'Snus ', gradeTitle:'Marc-André 2', bio:'', photo:''},
-  {id:'Marc-André-3', grade:'Marc-André', number:3, name:'Fox', nick:'Fus ', gradeTitle:'Marc-André 3', bio:'', photo:''}
-  ];
+  {id:'Marc-André-1', grade:'Marc-André', number:1, name:'Lachi', nick:'Snus', gradeTitle:'Marc-André 1', bio:'', photo:''},
+  {id:'Marc-André-2', grade:'Marc-André', number:2, name:'Javaux', nick:'Rabittus', gradeTitle:'Marc-André 2', bio:'', photo:''},
+  {id:'Marc-André-3', grade:'Marc-André', number:3, name:'Fox', nick:'Fus', gradeTitle:'Marc-André 3', bio:'', photo:''},
+
+  {id:'Erasmus-1', grade:'Erasmus', number:1, name:'Leruth', nick:'Minibus', gradeTitle:'Erasmus 1', bio:'', photo:''},
+];
 function load(k,fallback){try{const v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)?v:fallback}catch{return fallback}}
 // Les fiches publiques proviennent toujours du code GitHub.
 // Le mode Édition est une prévisualisation locale (sans sauvegarde permanente).
@@ -1051,7 +1056,13 @@ function renderDisciples(){
  for(const grade of grades){
  const list=disciples.filter(p=>p.grade===grade&&[p.name,p.nick,p.bio,p.gradeTitle,p.grade,p.number].join(' ').toLocaleLowerCase().includes(q));
  if(!list.length)continue;
- const section=el('section','grade'),head=el('div','grade-head');head.append(el('h3','',grade+'s'),el('span','','· 3 rangs'));section.append(head);
+const section=el('section','grade'),head=el('div','grade-head');
+const count=disciples.filter(p=>p.grade===grade).length;
+head.append(
+    el('h3','',grade==='Erasmus'?'Erasmus':grade+'s'),
+    el('span','','· '+count+(count===1?' rang':' rangs'))
+);
+section.append(head);
  const cards=el('div','people');list.sort((a,b)=>a.number-b.number).forEach(p=>cards.append(personCard(p,'disciple')));section.append(cards);root.append(section)
  }
 }
